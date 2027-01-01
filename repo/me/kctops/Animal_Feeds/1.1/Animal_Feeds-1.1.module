@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "me.kctops",
+    "module": "Animal_Feeds",
+    "version": "1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.8"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "Animal_Feeds-1.1.jar",
+          "url": "Animal_Feeds-1.1.jar",
+          "size": 19787,
+          "sha512": "8b4f3a23439703bfae1e532ae0937444cf2c3efed8ce1a80800c475951e511985742cd27debab6b5b5c8ffc658a97051faec34fc5f2b614a01ab1edc8c665fa1",
+          "sha256": "7c19783b83bbb34399b5add851f08ce5a9aff6f06ee12653f4634e9180a004ca",
+          "sha1": "b54fc227a6f107d7ddce917dc49915a8f6abff1b",
+          "md5": "bfac52b4f387dc3504c042d3df1aeba6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "Animal_Feeds-1.1.jar",
+          "url": "Animal_Feeds-1.1.jar",
+          "size": 19787,
+          "sha512": "8b4f3a23439703bfae1e532ae0937444cf2c3efed8ce1a80800c475951e511985742cd27debab6b5b5c8ffc658a97051faec34fc5f2b614a01ab1edc8c665fa1",
+          "sha256": "7c19783b83bbb34399b5add851f08ce5a9aff6f06ee12653f4634e9180a004ca",
+          "sha1": "b54fc227a6f107d7ddce917dc49915a8f6abff1b",
+          "md5": "bfac52b4f387dc3504c042d3df1aeba6"
+        }
+      ]
+    }
+  ]
+}

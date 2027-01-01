@@ -1,0 +1,38 @@
+#If true, Level 1 Farmers will only offer a maximum of ONE type of animal feed.
+limitLevelOneFeedTrades = true
+# Default: 1
+# Range: 1 ~ 5
+chicken_feed_level = 1
+# Default: 1
+# Range: 1 ~ 5
+cow_feed_level = 1
+# Default: 1
+# Range: 1 ~ 5
+pig_feed_level = 1
+# Default: 1
+# Range: 1 ~ 5
+sheep_feed_level = 1
+# Default: 1
+# Range: 1 ~ 5
+rabbit_feed_level = 1
+# Default: 2
+# Range: 1 ~ 5
+horse_feed_level = 2
+# Default: 2
+# Range: 1 ~ 64
+chicken_feed_cost = 2
+# Default: 4
+# Range: 1 ~ 64
+cow_feed_cost = 4
+# Default: 4
+# Range: 1 ~ 64
+pig_feed_cost = 4
+# Default: 4
+# Range: 1 ~ 64
+sheep_feed_cost = 4
+# Default: 5
+# Range: 1 ~ 64
+rabbit_feed_cost = 5
+# Default: 8
+# Range: 1 ~ 64
+horse_feed_cost = 8

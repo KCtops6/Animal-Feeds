@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "me.kctops",
+    "module": "Animal_Feeds",
+    "version": "neoforge-1.21.1-1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.8"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "Animal_Feeds-neoforge-1.21.1-1.0.jar",
+          "url": "Animal_Feeds-neoforge-1.21.1-1.0.jar",
+          "size": 18039,
+          "sha512": "2ce460d87d12f4596210a107147cc6af89d88bec27949de3f470cf1e99e0ce0d7dd166496629a8f3426a871750e26c5925a84834104ab357218f6e5fee0f4778",
+          "sha256": "ad3b1392df3da400b1299beac8bb4d0a186a3a4f8d475e8c114766036dad7316",
+          "sha1": "ddde44c9937aae575e10b6e2fea02b3e17ad1dc4",
+          "md5": "ee0ed3cf3596bdc06781cb2389384f1e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "Animal_Feeds-neoforge-1.21.1-1.0.jar",
+          "url": "Animal_Feeds-neoforge-1.21.1-1.0.jar",
+          "size": 18039,
+          "sha512": "2ce460d87d12f4596210a107147cc6af89d88bec27949de3f470cf1e99e0ce0d7dd166496629a8f3426a871750e26c5925a84834104ab357218f6e5fee0f4778",
+          "sha256": "ad3b1392df3da400b1299beac8bb4d0a186a3a4f8d475e8c114766036dad7316",
+          "sha1": "ddde44c9937aae575e10b6e2fea02b3e17ad1dc4",
+          "md5": "ee0ed3cf3596bdc06781cb2389384f1e"
+        }
+      ]
+    }
+  ]
+}

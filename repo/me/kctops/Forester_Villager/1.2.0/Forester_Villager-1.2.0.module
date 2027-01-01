@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "me.kctops",
+    "module": "Forester_Villager",
+    "version": "1.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.8"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "Forester_Villager-1.2.0.jar",
+          "url": "Forester_Villager-1.2.0.jar",
+          "size": 25562,
+          "sha512": "0898c660897d69ad719a9a8d22b55cf2b5bfbe310a40c342e017c7932ea07281b44bd584cb4b7d610b2f6413624078df93a37844387f34e9542b50f9d3fc67b1",
+          "sha256": "019c7e6ff4254199522f56b1ed7d90af4438b5b93375c52ed9bf3e33c33757f5",
+          "sha1": "0e65dd922af07545676a49bdc3e844accfc6aa14",
+          "md5": "a3d3c205c03a225e0fef76bd271aa2e6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "Forester_Villager-1.2.0.jar",
+          "url": "Forester_Villager-1.2.0.jar",
+          "size": 25562,
+          "sha512": "0898c660897d69ad719a9a8d22b55cf2b5bfbe310a40c342e017c7932ea07281b44bd584cb4b7d610b2f6413624078df93a37844387f34e9542b50f9d3fc67b1",
+          "sha256": "019c7e6ff4254199522f56b1ed7d90af4438b5b93375c52ed9bf3e33c33757f5",
+          "sha1": "0e65dd922af07545676a49bdc3e844accfc6aa14",
+          "md5": "a3d3c205c03a225e0fef76bd271aa2e6"
+        }
+      ]
+    }
+  ]
+}
